@@ -1,0 +1,97 @@
+export const manifest = {
+  id: 'aura',
+  name: 'Aura',
+  version: '1.0.0',
+  description:
+    'A luxury fashion & lifestyle theme designed for high-end e-commerce. ' +
+    'Minimal aesthetic with editorial typography, generous whitespace, and ' +
+    'smooth 60fps animations. Inspired by Apple, COS, and Shopify Prestige.',
+  author: {
+    name: 'AuraTemplate',
+    url: 'https://auratemplate.com',
+  },
+  engine: {
+    minVersion: '1.0.0',
+    compatible: ['1.x'],
+  },
+  supportedBusinesses: [
+    'Luxury Clothing',
+    'Shoes',
+    'Jewelry',
+    'Boutiques',
+    'Perfumes',
+    'Cosmetics',
+    'Lifestyle Brands',
+    'Luxury Furniture',
+    'Designer Stores',
+    'Fashion Marketplace',
+  ],
+  supportedPlans: [
+    {
+      id: 'starter',
+      label: 'Starter',
+      features: ['All sections', '3 presets', 'Basic customization'],
+    },
+    {
+      id: 'growth',
+      label: 'Growth',
+      features: ['All sections', '5 presets', 'Full customization', 'Priority support'],
+    },
+    {
+      id: 'enterprise',
+      label: 'Enterprise',
+      features: [
+        'All sections',
+        '5 presets',
+        'Full customization',
+        'White-label',
+        'Dedicated support',
+        'Custom components',
+      ],
+    },
+  ],
+  assets: {
+    preview: 'assets/preview.png',
+    thumbnail: 'assets/thumbnail.png',
+    cover: 'assets/cover.png',
+    logo: 'assets/logo.svg',
+  },
+  pages: [
+    'home',
+    'category',
+    'collection',
+    'product',
+    'search',
+    'cart',
+    'checkout',
+    'wishlist',
+    'about',
+    'contact',
+    'privacy',
+    'refund',
+    'shipping',
+    'terms',
+    'notFound',
+  ],
+  sections: [
+    'announcementBar',
+    'header',
+    'hero',
+    'categories',
+    'collections',
+    'featuredProducts',
+    'productGrid',
+    'productGallery',
+    'relatedProducts',
+    'reviews',
+    'newsletter',
+    'footer',
+    'search',
+    'cart',
+    'checkout',
+    'breadcrumb',
+  ],
+  presets: ['luxury', 'minimal', 'editorial', 'dark', 'light'],
+};
+
+export type ThemeManifest = typeof manifest;

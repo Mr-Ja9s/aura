@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "build": 1,
+  "releaseDate": "2026-07-08",
+  "engine": {
+    "minVersion": "1.0.0",
+    "lastTested": "1.0.0"
+  },
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-07-08",
+      "changes": [
+        "Initial release",
+        "16 presentation components",
+        "15 page templates",
+        "5 style presets",
+        "Full design token system",
+        "Schema-based customization"
+      ]
+    }
+  ]
+}
